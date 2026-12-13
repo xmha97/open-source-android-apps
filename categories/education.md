@@ -6,7 +6,7 @@ A curated list of open-source applications for learning, studying, and self-impr
 
 | App Name | Description | Language | License | ⭐ Stars | Download |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [**AnkiDroid**](https://github.com/ankidroid/Anki-Android) | A powerful, intelligent flashcard app that uses spaced repetition. | `Kotlin` | `GPL-3.0` | 12.4k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.ichi2.anki) |
+| [**AnkiDroid**](https://github.com/ankidroid/Anki-Android) | A powerful, intelligent flashcard app that uses spaced repetition. | `Kotlin` | `GPL-3.0` | 12.5k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.ichi2.anki) |
 | [**Awesome-Campus**](https://github.com/MummyDing/Awesome-Campus) | An Android app for students of Jiangxi Normal University. | `Java` | `GPL-3.0` | 122 | — |
 | [**Enguage**](https://github.com/pjay94/enguageapp) | A mobile app for Polish speakers to learn English spelling and phrasal verbs. | `Java` | Not specified | 2 | — |
 | [**festnimbus**](https://github.com/appteam-nith/festnimbus) | An open-source college app for the technical fest of NIT Hamirpur, India. | `Java` | `GPL-3.0` | 11 | — |
@@ -15,7 +15,7 @@ A curated list of open-source applications for learning, studying, and self-impr
 | [**Hillffair**](https://github.com/appteam-nith/Hillffair) | The official open-source app for the cultural fest of NIT Hamirpur, India. | `Java` | `GPL-3.0` | 24 | — |
 | [**Hubble Gallery**](https://github.com/derekcsm/hubble_gallery) | An app to view, save, and read about the Hubble Telescope's best images. | `Java` | `Apache-2.0` | 223 | — |
 | [**Learn Braille**](https://github.com/braille-systems/learn-braille) | A screen-reader compatible app for studying the Russian Braille alphabet. | `Kotlin` | `Apache-2.0` | 12 | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.github.braillesystems.learnbraille) |
-| [**LeeCo**](https://github.com/Nightonke/LeeCo) | An app for algorithm problems, solutions, and discussions from LeetCode. | `Java` | `Apache-2.0` | 499 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/Nightonke/LeeCo) |
+| [**LeeCo**](https://github.com/Nightonke/LeeCo) | An app for algorithm problems, solutions, and discussions from LeetCode. | `Java` | `Apache-2.0` | 498 | [![Download](https://img.shields.io/badge/Download-APK-blue)](https://github.com/Nightonke/LeeCo) |
 | [**NSIT Connect**](https://github.com/NSITonline/NSIT-Connect) | The official companion app for students of Netaji Subhas University of Technology. | `Java` | `MIT` | 70 | — |
 | [**Oppia**](https://github.com/oppia/oppia-android) | An interactive learning app that enables users to create and share lessons. | `Kotlin` | `Apache-2.0` | 425 | — |
 | [**Sahayak**](https://github.com/Neophytes/microsoft-pragyan-hackathon) | A fun-filled educational tool aimed at rural children and adults in India. | `Java` | `MIT` | 18 | — |
